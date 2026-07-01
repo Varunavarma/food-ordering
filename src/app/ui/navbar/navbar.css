@@ -1,0 +1,11 @@
+.navbar-brand{
+    font-size:28px;
+}
+
+.nav-link{
+    margin-left:15px;
+}
+
+.nav-link:hover{
+    color:yellow !important;
+}

@@ -1,0 +1,24 @@
+<div class="card shadow h-100">
+
+  <img
+    [src]="foodData?.strMealThumb"
+    class="card-img-top"
+    alt="Food">
+
+  <div class="card-body">
+
+    <h5>{{ foodData?.strMeal }}</h5>
+
+    <p>{{ foodData?.strCategory }}</p>
+
+    <a
+      class="btn btn-danger"
+      [routerLink]="['/food', foodData?.idMeal]">
+
+      View Details
+
+    </a>
+
+  </div>
+
+</div>

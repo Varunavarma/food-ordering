@@ -1,0 +1,27 @@
+.carousel img{
+
+height:500px;
+
+object-fit:cover;
+
+}
+
+.card img{
+
+height:250px;
+
+object-fit:cover;
+
+}
+
+.card{
+
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:scale(1.05);
+
+}

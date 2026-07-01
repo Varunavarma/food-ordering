@@ -1,0 +1,35 @@
+<div class="container mt-5">
+
+    <h1 class="text-center text-danger mb-5">
+        🍔 Our Menu
+    </h1>
+
+    @if (foods.length === 0) {
+
+        <div class="text-center">
+
+            <h4>Loading menu...</h4>
+
+        </div>
+
+    } @else {
+
+        <div class="row">
+
+            @for (food of foods; track food.idMeal) {
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+
+                    <app-food-card
+                        [foodData]="food">
+                    </app-food-card>
+
+                </div>
+
+            }
+
+        </div>
+
+    }
+
+</div>
